@@ -24,4 +24,5 @@
 - Audience segmentation
 
 ### Deliverable
-Detailed research article outline and descriptive storyboard in Microsoft Word format.
+**Full Project Report**
+[View Complete Research Article Outline – Week 2](02-Research-Article-Outline-Storyboard/Week_2_Research_Article_Outline_and_Storyboard_Deepika_Sharma.docx)
