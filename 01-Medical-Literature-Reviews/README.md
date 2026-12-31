@@ -27,4 +27,6 @@ A comprehensive literature review exploring liquid biopsy as a minimally invasiv
 - Critical analysis of research
 
 ### Project document
-See the accompanying Word report in the main repository.
+## Full Project Report
+
+[View / Download Liquid Biopsy Medical Writing Report](Liquid_Biopsy_Medical_Writing_Assessment.docx)
