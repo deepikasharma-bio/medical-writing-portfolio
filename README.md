@@ -4,7 +4,7 @@ Biotechnology | Medical Writing | Scientific Communication
 
 Welcome to my professional portfolio!
 
-I am a Biotechnology postgraduate with an academic background in Microbiology and a strong interest in medical writing, oncology research, molecular biology and evidence-based healthcare communication.
+I am an M.Sc. Biotechnology student with an academic background in Microbiology and a strong interest in medical writing, oncology research, molecular biology and evidence-based healthcare communication.
 
 🔬 Areas of Interest
 - Medical and Scientific Writing
