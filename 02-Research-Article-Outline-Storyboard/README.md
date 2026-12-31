@@ -24,6 +24,10 @@
 - Audience segmentation
 
 ### Deliverable
-Full Research Article Outline
+## 02. Research Article Outline & Storyboard
 
-View / Download Week 2 Research Article Outline
+**Topic:** Liquid Biopsy and Circulating Tumour DNA (ctDNA) in Colorectal Cancer
+
+### Full Research Article Outline
+
+[View / Download Week 2 Research Article Outline](https://github.com/deepikasharma-bio/medical-writing-portfolio/blob/main/02-Research-Article-Outline-Storyboard/Week_2_Research_Article_Outline_and_Storyboard_Deepika_Sharma.docx)
